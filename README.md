@@ -56,7 +56,7 @@ Built for **Code At Christmas 2025** — a hackathon where weird, funny, and coz
 
 ![Temporal Catastrophe GIF](path-to-gif-or-screenshot.gif)  
 
-Check out the live demo here: [Live App Link]  
+Check out the live demo here: [https://timetravelmachine.lovable.app/]  
 
 ---
 
